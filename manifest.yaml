@@ -1,0 +1,6 @@
+id: christmas-greetings
+name: Christmas Greetings
+summary: Christmas wishes in 8 languages
+desc: Rotating Christmas greetings in eight languages with changing holiday colors.
+author: Dendrdd
+refresh_interval_seconds: 30
